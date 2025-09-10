@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table-Html</title>
+</head>
+<body> 
+
+    <style>
+        table, th, td {
+            border: 2px solid black;   
+            border-collapse: collapse;
+            text-align: center;
+        }
+        .Table-5, .Table-6 {
+            border-collapse: collapse;
+            border: 2px solid black;
+        }
+
+        .Table-01, .Table-02, .Table-03, .Table-08, .Table-10 {
+            border-collapse: separate;
+            border: 1px solid black;
+        }
+
+        table {
+        width: 250px;
+        height: 200px;
+        margin: auto;
+        }
+
+        .table-title {
+        text-align: center;
+        font-weight: bold;
+        }
+
+    </style>
+
+    <hr>
+    <p class="table-title">Table - 01</p>
+    <table border="1" class="Table-01">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Country</th>
+        </tr>
+        <tr>
+            <td>Harry Depp</td>
+            <td>28</td>
+            <td>Britain</td>
+        </tr>
+        <tr>
+            <td>John Smith</td>
+            <td>35</td>
+            <td>USA</td>
+        </tr>
+        <tr>
+            <td>Ram Krishna</td>
+            <td>19</td>
+            <td>Nepal</td>
+        </tr>
+    </table>
+    <br>
+
+    <hr>
+    <p class="table-title">Table - 02</p>
+    <table border="1" class="Table-02">
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+        </tr>
+        <tr>
+            <td>Butter</td>
+            <td>3 Kilogram</td>
+        </tr>
+        <tr>
+            <td>Milk</td>
+            <td>3 Liters</td>
+        </tr>
+    </table>
+    <br>
+
+
+    <hr>
+    <p class="table-title">Table - 03</p>
+    <table border="1" class="Table-03">
+        <tr>
+            <th>Product</th>
+            <th>Flavors</th>
+        </tr>
+        <tr>
+            <td rowspan="3">Milk</td>
+            <td>Almond</td>
+        </tr>
+         <tr>
+            <td>Mango</td>
+        </tr>
+         <tr>
+            <td>Chocolate</td>
+        </tr>
+         <tr>
+            <td colspan="2">These are exclusive flavors</td>
+        </tr>
+    </table>
+    <br>
+
+    <hr>
+    <p class="table-title">Table - 05</p>
+    <table border="1" class="Table-05">
+        <tr>
+            <td rowspan="6">section</td>
+            <td rowspan="3">subsection 1</td>
+            <td>text1</td>
+        </tr>
+         <tr>
+            <td>text2</td>
+        </tr>
+         <tr>
+            <td>text3</td>
+        </tr>
+         <tr>
+            <td rowspan="2">subsection 2</td>
+            <td></td>
+        </tr>
+         <tr>
+            <td></td>
+        </tr>
+         <tr>
+            <td>subsection 3</td>
+            <td></td>
+        </tr>
+    </table>
+    <br>
+
+    <hr>
+    <p class="table-title">Table - 06</p>
+    <table border="1" class="Table-6">
+        <tr>
+            <td>1</td>
+            <td rowspan="2">2</td>
+            <td>3</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>6</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+        </tr>
+    </table>
+    <br>
+
+    <hr>
+    <p class="table-title">Table - 08</p>
+    <table border="1" class="Table-08">
+       
+        <tr>
+            <th colspan="3">Product</th>
+        </tr>
+
+        <tr>
+            <th>No</th>
+            <th>P.Name</th>
+            <th>P.Count</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Pen</td>
+            <td rowspan="3">50</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Book</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Dust</td>
+        </tr>
+    </table>
+    <br>
+
+    <hr>
+    <p class="table-title">Table - 10</p>
+    <table border="1" class="Table-10">
+        <tr>
+            <td rowspan="2">A</td>
+            <td>B</td>
+            <td rowspan="3">D</td>
+            <td colspan="2">E</td>
+            <td>F</td>
+        </tr>
+
+        <tr>
+            <td>C</td>
+            <td rowspan="2">G</td>
+            <td rowspan="2">H</td>
+            <td rowspan="2">I</td>
+        </tr>
+
+        <tr>
+            <td colspan="2">J</td>
+        </tr>
+
+        <tr>
+            <td colspan="3">K</td>
+            <td>L</td>
+            <td colspan="2">M</td>
+        </tr>
+    </table>
+    <br>
+
+</body>
+</html>
